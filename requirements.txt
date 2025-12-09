@@ -1,0 +1,20 @@
+# Основные зависимости для fastapi-openapi-plus
+# Установка: pip install -r requirements.txt
+#
+# Для разработки (dev зависимости, включая pytest-cov):
+#   pip install -e ".[dev]"
+#
+# Для CLI утилиты (audit зависимости):
+#   pip install -e ".[audit]"
+
+# FastAPI и Pydantic
+fastapi>=0.104.0
+pydantic>=1.10.0
+
+# Coverage (для тестирования)
+# Включено в dev зависимости (pytest-cov>=4.1.0)
+# Все отчеты coverage генерируются в tests/:
+#   - tests/.coverage (бинарный файл)
+#   - tests/coverage.xml (XML отчет)
+#   - tests/htmlcov/ (HTML отчет)
+
